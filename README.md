@@ -1,6 +1,8 @@
 # RAG de asteroides, cometas y meteoritos
 
-Proyecto del Electivo Profesional de Deep Learning de la Universidad de Los Lagos, realizado por Álvaro Andler y Elías Soto. Se compararon tres modelos locales con Ollama para elegir el generador de un asistente que responde con evidencia documental sobre cuerpos menores del sistema solar.
+## Proyecto del Electivo Profesional de Deep Learning
+
+Se compararon tres modelos locales con Ollama para elegir el generador de un asistente que responde con evidencia documental sobre cuerpos menores del sistema solar.
 
 [Informe del Avance 1 (PDF)](informe-deep-learning.pdf)
 
