@@ -1,0 +1,134 @@
+[
+  {
+    "id": "PRU-01",
+    "respondible": true,
+    "respuesta": "La estela luminosa producida durante la entrada de un meteoroide en la atmósfera.",
+    "documento": "D01",
+    "fragmento": "D01-F01"
+  },
+  {
+    "id": "PRU-02",
+    "respondible": true,
+    "respuesta": "L4 y L5.",
+    "documento": "D02",
+    "fragmento": "D02-F03"
+  },
+  {
+    "id": "PRU-03",
+    "respondible": true,
+    "respuesta": "El cinturón de Kuiper.",
+    "documento": "D03",
+    "fragmento": "D03-F01"
+  },
+  {
+    "id": "PRU-04",
+    "respondible": true,
+    "respuesta": "Orión.",
+    "documento": "D04",
+    "fragmento": "D04-F03"
+  },
+  {
+    "id": "PRU-05",
+    "respondible": false,
+    "justificacion": "El corpus menciona el regreso de Halley al sistema solar interior y su relación con las eta acuáridas, pero no da el período de rotación de su núcleo."
+  },
+  {
+    "id": "PRU-06",
+    "respondible": true,
+    "respuesta": "Permiten estudiar material de otros lugares de la Luna además de los pocos sitios de alunizaje de Apolo.",
+    "documento": "D05",
+    "fragmento": "D05-F02"
+  },
+  {
+    "id": "PRU-07",
+    "respondible": true,
+    "respuesta": "Activó sus propulsores para retroceder.",
+    "documento": "D06",
+    "fragmento": "D06-F02"
+  },
+  {
+    "id": "PRU-08",
+    "respondible": true,
+    "respuesta": "El 24 de septiembre de 2023.",
+    "documento": "D07",
+    "fragmento": "D07-F03"
+  },
+  {
+    "id": "PRU-09",
+    "respondible": true,
+    "respuesta": "La observación de ocultaciones estelares.",
+    "documento": "D08",
+    "fragmento": "D08-F03"
+  },
+  {
+    "id": "PRU-10",
+    "respondible": false,
+    "justificacion": "El corpus describe los cuerpos que orbitó Dawn y su estructura, pero no documenta la potencia eléctrica de la nave."
+  },
+  {
+    "id": "PRU-11",
+    "respondible": true,
+    "respuesta": "En 2061.",
+    "documento": "D09",
+    "fragmento": "D09-F02"
+  },
+  {
+    "id": "PRU-12",
+    "respondible": true,
+    "respuesta": "Que está organizado en capas y que el material más denso se concentra en el núcleo.",
+    "documento": "D10",
+    "fragmento": "D10-F01"
+  },
+  {
+    "id": "PRU-13",
+    "respondible": true,
+    "respuesta": "Meteoroide.",
+    "documento": "D01",
+    "fragmento": "D01-F01"
+  },
+  {
+    "id": "PRU-14",
+    "respondible": true,
+    "respuesta": "Níquel y hierro.",
+    "documento": "D02",
+    "fragmento": "D02-F02"
+  },
+  {
+    "id": "PRU-15",
+    "respondible": false,
+    "justificacion": "Los fragmentos confirman la presencia del mineral, pero no especifican qué porcentaje de la muestra representaba."
+  },
+  {
+    "id": "PRU-16",
+    "respondible": true,
+    "respuesta": "En dirección opuesta al Sol.",
+    "documento": "D03",
+    "fragmento": "D03-F02"
+  },
+  {
+    "id": "PRU-17",
+    "respondible": true,
+    "respuesta": "En agosto.",
+    "documento": "D04",
+    "fragmento": "D04-F03"
+  },
+  {
+    "id": "PRU-18",
+    "respondible": true,
+    "respuesta": "Carbono y nitrógeno.",
+    "documento": "D07",
+    "fragmento": "D07-F02"
+  },
+  {
+    "id": "PRU-19",
+    "respondible": true,
+    "respuesta": "Ceres.",
+    "documento": "D10",
+    "fragmento": "D10-F02"
+  },
+  {
+    "id": "PRU-20",
+    "respondible": false,
+    "justificacion": "El corpus contiene la fecha del sobrevuelo y el tipo de material recogido, pero no una temperatura del núcleo."
+  }
+]

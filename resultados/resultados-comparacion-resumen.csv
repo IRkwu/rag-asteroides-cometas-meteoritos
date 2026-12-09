@@ -1,0 +1,123 @@
+﻿modelo,id_pregunta,repeticion,pregunta,respuesta,carga_ms,inferencia_ms,vram_gib
+llama3.2:3b,DES-01,1,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo se llama meteorito.,6344.8,601.312,2.39
+llama3.2:3b,DES-02,1,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter.,3.657,458.117,2.39
+llama3.2:3b,DES-03,1,¿Qué dos tipos de cola puede presentar un cometa?,Sin evidencia suficiente para determinar qué dos tipos de cola puede presentar un cometa.,2.65,408.93,2.39
+llama3.2:3b,DES-04,1,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,Sin evidencia suficiente.,3.154,224.346,2.39
+llama3.2:3b,DES-05,1,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente para proporcionar la masa total del cometa Wild 2 en kilogramos.,3.114,379.29,2.39
+llama3.2:3b,DES-06,1,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,"Según el documento [D05-F01], los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio. Parte de esas rocas terminan cayendo en la Tierra como meteoritos lunares.",2.65,833.8,2.39
+llama3.2:3b,DES-07,1,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"La característica de la superficie de Bennu que explica que una nave pudiera hundirse al tocarla es que las partículas del exterior están poco unidas y dejan espacios entre ellas, lo que la hace muy suelta y poco resistente al contacto.",3.156,880.769,2.39
+llama3.2:3b,DES-08,1,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos.",2.732,596.825,2.39
+llama3.2:3b,DES-09,1,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,Sin evidencia suficiente para determinar contra cuál de los dos asteroides del sistema binario chocó DART.,3.197,457.952,2.39
+llama3.2:3b,DES-10,1,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente para proporcionar una respuesta precisa.,2.858,256.411,2.39
+llama3.2:3b,DES-11,1,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Sin evidencia suficiente.,2.855,253.65,2.39
+llama3.2:3b,DES-12,1,¿Qué nave orbitó tanto Vesta como Ceres?,Sin evidencia suficiente para determinar qué nave orbitó tanto Vesta como Ceres.,3.962,388.466,2.39
+llama3.2:3b,DES-13,1,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,Sin evidencia suficiente.,2.63,102.634,2.39
+llama3.2:3b,DES-14,1,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",La clase C es la más común entre los asteroides.,3.17,263.06,2.39
+llama3.2:3b,DES-15,1,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente para proporcionar una respuesta precisa.,3.224,254.752,2.39
+llama3.2:3b,DES-16,1,¿De qué cometa recolectó partículas la misión Stardust?,"Según el fragmento [D03-F03], la misión Stardust recolectó partículas del cometa Wild 2.",2.607,378.322,2.39
+llama3.2:3b,DES-17,1,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,Sin evidencia suficiente.,2.624,182.68,2.39
+llama3.2:3b,DES-18,1,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,Sin evidencia suficiente.,3.66,181.424,2.39
+llama3.2:3b,DES-19,1,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,"Según [D08-F02], el tiempo que tardaba Dimorphos en orbitar a Didymos disminuyó en unos 33 minutos después del choque.",2.899,565.23,2.39
+llama3.2:3b,DES-20,1,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,3.742,102.08,2.39
+llama3.2:3b,DES-01,2,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo se llama meteorito.,2.615,487.525,2.39
+llama3.2:3b,DES-02,2,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter.,2.642,415.819,2.39
+llama3.2:3b,DES-03,2,¿Qué dos tipos de cola puede presentar un cometa?,Sin evidencia suficiente para determinar qué dos tipos de cola puede presentar un cometa.,2.59,256.265,2.39
+llama3.2:3b,DES-04,2,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,Sin evidencia suficiente.,2.873,86.699,2.39
+llama3.2:3b,DES-05,2,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente para proporcionar la masa total del cometa Wild 2 en kilogramos.,3.272,282.534,2.39
+llama3.2:3b,DES-06,2,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,Sin evidencia suficiente.,2.62,88.511,2.39
+llama3.2:3b,DES-07,2,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"La característica de la superficie de Bennu que explica que una nave pudiera hundirse al tocarla es que las partículas del exterior de Bennu están poco unidas y dejan espacios entre ellas, lo que crea una superficie tan suelta que ofrece poca resistencia al contacto.",2.615,834.868,2.39
+llama3.2:3b,DES-08,2,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos.",2.865,476.787,2.39
+llama3.2:3b,DES-09,2,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,Sin evidencia suficiente para determinar contra cuál de los dos asteroides del sistema binario chocó DART.,2.923,338.663,2.39
+llama3.2:3b,DES-10,2,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente para proporcionar la respuesta a la pregunta.,2.619,194.918,2.39
+llama3.2:3b,DES-11,2,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Sin evidencia suficiente.,2.61,183.226,2.39
+llama3.2:3b,DES-12,2,¿Qué nave orbitó tanto Vesta como Ceres?,La nave que orbitó tanto Vesta como Ceres fue la sonda Dawn.,2.613,219.362,2.39
+llama3.2:3b,DES-13,2,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,Sin evidencia suficiente.,2.604,98.82,2.39
+llama3.2:3b,DES-14,2,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",La clase C es la más común entre los asteroides.,2.693,185.671,2.39
+llama3.2:3b,DES-15,2,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente para proporcionar una respuesta precisa.,2.579,254.635,2.39
+llama3.2:3b,DES-16,2,¿De qué cometa recolectó partículas la misión Stardust?,La misión Stardust recolectó partículas del cometa Wild 2.,2.901,247.467,2.39
+llama3.2:3b,DES-17,2,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,Sin evidencia suficiente.,2.626,101.826,2.39
+llama3.2:3b,DES-18,2,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,Sin evidencia suficiente.,3.142,182.635,2.39
+llama3.2:3b,DES-19,2,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,"Según el fragmento [D08-F01], el tiempo que tardaba Dimorphos en orbitar a Didymos disminuyó en unos 33 minutos después del choque.",3.211,522.004,2.39
+llama3.2:3b,DES-20,2,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,2.591,98.621,2.39
+gemma3:4b,DES-01,1,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo se llama meteorito [D01-F02].,2.857,736.717,2.68
+gemma3:4b,DES-02,1,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter [D02-F01].,2.862,699.42,2.68
+gemma3:4b,DES-03,1,¿Qué dos tipos de cola puede presentar un cometa?,Un cometa puede mostrar una cola de polvo y otra de iones [D03-F02].,2.605,613.035,2.68
+gemma3:4b,DES-04,1,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,"La Tierra debe atravesar un rastro de partículas liberadas por un cometa [D04-F01]. Por ejemplo, las eta acuáridas se producen cuando la Tierra cruza polvo dejado por el cometa Halley [D09-F01].",2.643,1148.849,2.68
+gemma3:4b,DES-05,1,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente.,2.642,291.674,2.68
+gemma3:4b,DES-06,1,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,Los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio [D05-F01]. Parte de esas rocas terminan cayendo en la Tierra como meteoritos lunares.,2.915,953.919,2.68
+gemma3:4b,DES-07,1,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"La superficie de Bennu tiene partículas poco unidas y deja espacios entre ellas, lo que ofrece poca resistencia al contacto [D06-F01].
+",2.632,781.746,2.68
+gemma3:4b,DES-08,1,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos [D07-F01].",2.643,942.856,2.68
+gemma3:4b,DES-09,1,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,"DART chocó intencionalmente contra Dimorphos, el miembro más pequeño del par [D08-F01].",3.185,668.144,2.68
+gemma3:4b,DES-10,1,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente.,3.143,285.25,2.68
+gemma3:4b,DES-11,1,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Las eta acuáridas se producen cuando la Tierra cruza polvo dejado por el cometa Halley [D09-F01].,3.868,707.774,2.68
+gemma3:4b,DES-12,1,¿Qué nave orbitó tanto Vesta como Ceres?,La sonda Dawn orbitó Vesta y Ceres [D10-F01].,2.665,514.277,2.68
+gemma3:4b,DES-13,1,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,El Centro Espacial Johnson conserva meteoritos recuperados en distintos lugares de la Tierra [D01-F03].,2.589,629.183,2.68
+gemma3:4b,DES-14,1,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",El tipo C es el más frecuente [D02-F02].,3.15,485.827,2.68
+gemma3:4b,DES-15,1,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente.,3.103,312.72,2.68
+gemma3:4b,DES-16,1,¿De qué cometa recolectó partículas la misión Stardust?,La misión Stardust recolectó partículas del cometa Wild 2 [D03-F03].,2.619,598.131,2.68
+gemma3:4b,DES-17,1,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,Las estelas parecen salir de una misma región del cielo debido a un efecto de perspectiva [D04-F02].,3.41,638.044,2.68
+gemma3:4b,DES-18,1,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,El fosfato de magnesio y sodio [D07-F02] sorprendió a los investigadores al analizar la muestra de Bennu.,2.606,701.526,2.68
+gemma3:4b,DES-19,1,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,Los estudios citados por NASA estimaron que el tiempo que tardaba Dimorphos en orbitar a Didymos disminuyó en unos 33 minutos después del choque [D08-F02].,2.704,961.197,2.68
+gemma3:4b,DES-20,1,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,2.863,277.938,2.68
+gemma3:4b,DES-01,2,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo se llama meteorito [D01-F02].,4.187,727.03,2.68
+gemma3:4b,DES-02,2,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter [D02-F01].,2.578,687.889,2.68
+gemma3:4b,DES-03,2,¿Qué dos tipos de cola puede presentar un cometa?,Un cometa puede mostrar una cola de polvo y otra de iones [D03-F02].,2.592,466.904,2.68
+gemma3:4b,DES-04,2,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,"La Tierra debe atravesar un rastro de partículas liberadas por un cometa [D04-F01]. Por ejemplo, las eta acuáridas se producen cuando la Tierra cruza polvo dejado por el cometa Halley [D09-F01].",2.625,1028.655,2.68
+gemma3:4b,DES-05,2,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente.,2.613,165.288,2.68
+gemma3:4b,DES-06,2,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,Los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio [D05-F01]. Parte de esas rocas terminan cayendo en la Tierra como meteoritos lunares.,2.87,840.823,2.68
+gemma3:4b,DES-07,2,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"La superficie de Bennu tiene partículas poco unidas y deja espacios entre ellas, lo que ofrece poca resistencia al contacto [D06-F01].
+",2.921,629.694,2.68
+gemma3:4b,DES-08,2,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos [D07-F01].",2.619,818.885,2.68
+gemma3:4b,DES-09,2,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,"DART chocó intencionalmente contra Dimorphos, el miembro más pequeño del par [D08-F01].",2.616,541.089,2.68
+gemma3:4b,DES-10,2,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente.,2.634,289.808,2.68
+gemma3:4b,DES-11,2,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Las eta acuáridas se producen cuando la Tierra cruza polvo dejado por el cometa Halley [D09-F01].,2.618,696.693,2.68
+gemma3:4b,DES-12,2,¿Qué nave orbitó tanto Vesta como Ceres?,La sonda Dawn orbitó Vesta y Ceres [D10-F01].,2.634,399.109,2.68
+gemma3:4b,DES-13,2,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,El Centro Espacial Johnson conserva meteoritos recuperados en distintos lugares de la Tierra [D01-F03].,3.968,628.766,2.68
+gemma3:4b,DES-14,2,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",El tipo C es el más frecuente [D02-F02].,2.725,481.541,2.68
+gemma3:4b,DES-15,2,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente.,3.127,301.966,2.68
+gemma3:4b,DES-16,2,¿De qué cometa recolectó partículas la misión Stardust?,La misión Stardust recolectó partículas del cometa Wild 2 [D03-F03].,3.624,598.183,2.68
+gemma3:4b,DES-17,2,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,Las estelas parecen salir de una misma región del cielo debido a un efecto de perspectiva [D04-F02].,2.582,639.14,2.68
+gemma3:4b,DES-18,2,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,El fosfato de magnesio y sodio [D07-F02] sorprendió a los investigadores al analizar la muestra de Bennu.,2.606,739.736,2.68
+gemma3:4b,DES-19,2,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,Los estudios citados por NASA estimaron que el tiempo que tardaba Dimorphos en orbitar a Didymos disminuyó en unos 33 minutos después del choque [D08-F02].,2.58,959.655,2.68
+gemma3:4b,DES-20,2,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,2.672,280.182,2.68
+qwen3.5:4b,DES-01,1,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo recibe el nombre de meteorito [D01-F02].,2629.663,972.572,2.92
+qwen3.5:4b,DES-02,1,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter [D02-F01].,2.616,806.703,2.92
+qwen3.5:4b,DES-03,1,¿Qué dos tipos de cola puede presentar un cometa?,Un cometa puede presentar una cola de polvo y otra de iones [D03-F02].,3.154,688.99,2.92
+qwen3.5:4b,DES-04,1,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,"Para que ocurra una lluvia de meteoros asociada a un cometa, la Tierra debe cruzar el rastro de partículas liberado por el cometa al aproximarse al Sol [D04-F01].",2.682,1115.824,2.92
+qwen3.5:4b,DES-05,1,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente.,2.58,381.594,2.92
+qwen3.5:4b,DES-06,1,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,Los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio [D05-F01].,2.618,806.303,2.92
+qwen3.5:4b,DES-07,1,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"Las partículas del exterior de Bennu están poco unidas y dejan espacios entre ellas, lo que ofrece poca resistencia al contacto [D06-F01].",3.814,906.792,2.92
+qwen3.5:4b,DES-08,1,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos [D07-F01].",2.82,8911.369,2.92
+qwen3.5:4b,DES-09,1,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,"DART chocó contra Dimorphos, el miembro más pequeño del par [D08-F01].",3.319,710.044,2.92
+qwen3.5:4b,DES-10,1,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente.,2.628,379.529,2.92
+qwen3.5:4b,DES-11,1,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Las partículas que producen las eta acuáridas provienen del cometa Halley [D09-F01].,2.643,764.027,2.92
+qwen3.5:4b,DES-12,1,¿Qué nave orbitó tanto Vesta como Ceres?,La sonda Dawn orbitó tanto Vesta como Ceres [D10-F01].,2.608,667.718,2.92
+qwen3.5:4b,DES-13,1,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,El Centro Espacial Johnson conserva meteoritos recuperados en distintos lugares de la Tierra [D01-F03].,3.375,701.191,2.92
+qwen3.5:4b,DES-14,1,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",El tipo C es el más frecuente.,2.618,434.388,2.92
+qwen3.5:4b,DES-15,1,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente.,3.423,400.302,2.92
+qwen3.5:4b,DES-16,1,¿De qué cometa recolectó partículas la misión Stardust?,La misión Stardust recolectó partículas del cometa Wild 2 [D03-F03].,2.88,686.918,2.92
+qwen3.5:4b,DES-17,1,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,"Por un efecto de perspectiva, sus estelas parecen salir de una misma región del cielo, como los rieles paralelos que parecen juntarse en el horizonte [D04-F02].",3.637,966.918,2.92
+qwen3.5:4b,DES-18,1,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,"Los investigadores encontraron fosfato de magnesio y sodio en el polvo de la muestra de Bennu, un mineral que los datos de teledetección de la nave no habían revelado previamente [D07-F02].",3.139,1186.104,2.92
+qwen3.5:4b,DES-19,1,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,El período orbital de Dimorphos alrededor de Didymos disminuyó en unos 33 minutos [D08-F02].,2.805,816.643,2.92
+qwen3.5:4b,DES-20,1,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,3.162,331.432,2.92
+qwen3.5:4b,DES-01,2,¿Cómo se llama el fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo?,El fragmento rocoso que sobrevive al paso por la atmósfera y llega al suelo recibe el nombre de meteorito [D01-F02].,2.898,894.631,2.92
+qwen3.5:4b,DES-02,2,¿Entre las órbitas de qué planetas se encuentra el cinturón principal de asteroides?,El cinturón principal de asteroides se encuentra entre las órbitas de Marte y Júpiter [D02-F01].,2.578,810.57,2.92
+qwen3.5:4b,DES-03,2,¿Qué dos tipos de cola puede presentar un cometa?,Un cometa puede presentar una cola de polvo y otra de iones [D03-F02].,2.595,467.724,2.92
+qwen3.5:4b,DES-04,2,¿Qué debe atravesar la Tierra para que ocurra una lluvia de meteoros asociada a un cometa?,"Para que ocurra una lluvia de meteoros asociada a un cometa, la Tierra debe cruzar el rastro de partículas liberadas por el cometa al aproximarse al Sol [D04-F01]. Estas partículas entran en la atmósfera terrestre en un intervalo breve, produciendo el fenómeno luminoso conocido como meteoro [D01-F01].",3.671,1470.871,2.92
+qwen3.5:4b,DES-05,2,¿Cuál es la masa total del cometa Wild 2 en kilogramos?,Sin evidencia suficiente.,2.83,133.732,2.92
+qwen3.5:4b,DES-06,2,¿Qué proceso lanzó al espacio las rocas que después llegaron a la Tierra como meteoritos lunares?,Los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio [D05-F01].,2.911,578.302,2.92
+qwen3.5:4b,DES-07,2,¿Qué característica de la superficie de Bennu explica que una nave pudiera hundirse al tocarla?,"Las partículas del exterior de Bennu están poco unidas y dejan espacios entre ellas, lo que ofrece poca resistencia al contacto [D06-F01].",2.918,655.838,2.92
+qwen3.5:4b,DES-08,2,¿Cuántos gramos pesaba la muestra de Bennu estudiada por el equipo de OSIRIS-REx?,"La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos [D07-F01].",2.622,839.534,2.92
+qwen3.5:4b,DES-09,2,¿Contra cuál de los dos asteroides del sistema binario chocó DART?,"DART chocó contra Dimorphos, el miembro más pequeño del par [D08-F01].",2.641,484.089,2.92
+qwen3.5:4b,DES-10,2,¿Cuál fue el costo total de la misión DART en dólares?,Sin evidencia suficiente.,3.127,366.064,2.92
+qwen3.5:4b,DES-11,2,¿De qué cometa provienen las partículas que producen las eta acuáridas?,Las partículas que producen las eta acuáridas provienen del cometa Halley [D09-F01].,2.608,737.915,2.92
+qwen3.5:4b,DES-12,2,¿Qué nave orbitó tanto Vesta como Ceres?,La sonda Dawn orbitó tanto Vesta como Ceres [D10-F01].,2.628,435.68,2.92
+qwen3.5:4b,DES-13,2,¿Qué centro de la NASA conserva una colección de meteoritos recuperados en la Tierra?,El Centro Espacial Johnson conserva meteoritos recuperados en distintos lugares de la Tierra [D01-F03].,2.676,704.825,2.92
+qwen3.5:4b,DES-14,2,"¿Cuál de las clases C, S y M es la más común entre los asteroides?",El tipo C es el más frecuente.,3.461,437.387,2.92
+qwen3.5:4b,DES-15,2,¿Qué temperatura exacta tenía el suelo de Bennu en el punto de recolección cuando lo tocó la nave?,Sin evidencia suficiente.,3.218,382.647,2.92
+qwen3.5:4b,DES-16,2,¿De qué cometa recolectó partículas la misión Stardust?,La misión Stardust recolectó partículas del cometa Wild 2 [D03-F03].,2.625,688.77,2.92
+qwen3.5:4b,DES-17,2,¿Por qué las estelas de una lluvia de meteoros parecen salir de una misma región del cielo?,"Por un efecto de perspectiva, sus estelas parecen salir de una misma región del cielo, como los rieles paralelos que parecen juntarse en el horizonte [D04-F02].",2.647,979.775,2.92
+qwen3.5:4b,DES-18,2,¿Qué fosfato sorprendió a los investigadores al analizar la muestra de Bennu?,"Los investigadores encontraron fosfato de magnesio y sodio en el polvo de la muestra de Bennu, un mineral que los datos de teledetección de la nave no habían revelado anteriormente [D07-F02].",2.651,1171.07,2.92
+qwen3.5:4b,DES-19,2,¿En cuánto se redujo el período orbital de Dimorphos alrededor de Didymos después del choque?,El período orbital de Dimorphos se redujo en unos 33 minutos [D08-F02].,2.92,717.949,2.92
+qwen3.5:4b,DES-20,2,¿Cuántos meteoros se registraron en Puerto Montt durante las Oriónidas de octubre de 2025?,Sin evidencia suficiente.,2.955,332.363,2.92

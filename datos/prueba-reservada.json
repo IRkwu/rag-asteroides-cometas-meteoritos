@@ -1,0 +1,82 @@
+[
+  {
+    "id": "PRU-01",
+    "pregunta": "¿Qué es lo que vemos en el cielo cuando se produce un meteoro?"
+  },
+  {
+    "id": "PRU-02",
+    "pregunta": "¿En qué puntos de Lagrange se agrupan los asteroides troyanos?"
+  },
+  {
+    "id": "PRU-03",
+    "pregunta": "¿Qué región más allá de Neptuno se asocia con el origen de cometas de período corto?"
+  },
+  {
+    "id": "PRU-04",
+    "pregunta": "¿Cerca de qué constelación parecen originarse las Oriónidas?"
+  },
+  {
+    "id": "PRU-05",
+    "pregunta": "¿Cuántas horas tarda el núcleo del cometa Halley en girar sobre sí mismo?"
+  },
+  {
+    "id": "PRU-06",
+    "pregunta": "¿Qué aportan los meteoritos lunares respecto a las rocas recolectadas por los astronautas del programa Apolo?"
+  },
+  {
+    "id": "PRU-07",
+    "pregunta": "¿Qué hizo OSIRIS-REx para alejarse de la superficie de Bennu justo después de recoger la muestra?"
+  },
+  {
+    "id": "PRU-08",
+    "pregunta": "¿En qué fecha llegó a la Tierra la muestra recogida por OSIRIS-REx en Bennu?"
+  },
+  {
+    "id": "PRU-09",
+    "pregunta": "¿Qué técnica basada en el oscurecimiento momentáneo de una estrella se utilizó para seguir el movimiento de Didymos?"
+  },
+  {
+    "id": "PRU-10",
+    "pregunta": "¿Qué potencia, en vatios, entregaban los paneles solares de Dawn al llegar a Ceres?"
+  },
+  {
+    "id": "PRU-11",
+    "pregunta": "¿En qué año se espera que el cometa Halley regrese al sistema solar interior?"
+  },
+  {
+    "id": "PRU-12",
+    "pregunta": "¿Qué significa que el interior de Vesta y Ceres esté diferenciado?"
+  },
+  {
+    "id": "PRU-13",
+    "pregunta": "¿Cómo se denomina un fragmento pequeño de un asteroide o cometa mientras todavía viaja por el espacio?"
+  },
+  {
+    "id": "PRU-14",
+    "pregunta": "¿Qué dos metales menciona la ficha como componentes de los asteroides de tipo M?"
+  },
+  {
+    "id": "PRU-15",
+    "pregunta": "¿Qué porcentaje de la muestra de Bennu correspondía a fosfato de magnesio y sodio?"
+  },
+  {
+    "id": "PRU-16",
+    "pregunta": "¿En qué dirección se orienta el material de las colas de un cometa respecto del Sol?"
+  },
+  {
+    "id": "PRU-17",
+    "pregunta": "¿En qué mes sitúa la ficha la lluvia de meteoros de las Perseidas?"
+  },
+  {
+    "id": "PRU-18",
+    "pregunta": "¿Qué dos elementos menciona el artículo como abundantes en el polvo de Bennu junto con los compuestos orgánicos?"
+  },
+  {
+    "id": "PRU-19",
+    "pregunta": "¿Cuál de los dos cuerpos estudiados por Dawn presenta indicios de tener más agua?"
+  },
+  {
+    "id": "PRU-20",
+    "pregunta": "¿A qué temperatura exacta estaba el núcleo de Wild 2 en el momento del sobrevuelo de Stardust?"
+  }
+]
