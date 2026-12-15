@@ -7,7 +7,7 @@
   "formato_corpus": "JSON UTF-8",
   "objetivo": "Responder consultas de estudiantes y lectores de divulgación sobre estos cuerpos, las lluvias de meteoros y las misiones que los investigan, con evidencia trazable y abstención cuando el corpus no permite responder.",
   "criterios_inclusion": "Diez páginas públicas de NASA Ciencia y NASA Space Place, seleccionadas por su pertinencia, el detalle verificable de sus datos y la posibilidad de localizar cada hecho en una sección de la fuente.",
-  "limpieza": "Se redactaron paráfrasis de hechos y se separaron por tema con identificadores de documento y fragmento. Se omitieron cifras cambiantes, navegación, anuncios y material multimedia. Las preguntas y las guías de corrección se almacenan fuera del corpus.",
+  "limpieza": "Se redactaron paráfrasis de hechos y se separaron por tema con identificadores de documento y fragmento. Se omitieron cifras cambiantes, navegación, anuncios y material multimedia. Las preguntas y sus referencias se almacenan fuera del corpus.",
   "condiciones_uso": "Se incluyen paráfrasis con atribución, URL y sección de origen. Los originales HTML, fotografías, ilustraciones y logotipos se consultan en sus páginas de origen. El enlace siguiente corresponde a los lineamientos de NASA para su material multimedia.",
   "condiciones_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
   "extension": {
@@ -19,22 +19,22 @@
       "id": "D01",
       "tema": "Meteoroides, meteoros y meteoritos",
       "titulo": "¿Asteroide o meteoro: en qué se diferencian?",
-      "autor_institucional": "NASA Space Place",
+      "institucion": "NASA Space Place",
       "url": "https://spaceplace.nasa.gov/asteroid-or-meteor/sp/",
       "fragmentos": [
         {
           "id": "D01-F01",
-          "seccion_origen": "Respuesta corta y apartado «Meteoros»",
+          "seccion": "Respuesta corta y apartado «Meteoros»",
           "texto": "Un meteoroide puede ser un fragmento pequeño desprendido de un asteroide o de un cometa. Cuando el fragmento entra en la atmósfera terrestre, el fenómeno luminoso que deja a su paso recibe el nombre de meteoro."
         },
         {
           "id": "D01-F02",
-          "seccion_origen": "Meteoritos",
+          "seccion": "Meteoritos",
           "texto": "Algunos meteoroides sobreviven parcialmente a su paso por la atmósfera. Cuando una parte del objeto alcanza la superficie terrestre, la roca que queda recibe el nombre de meteorito."
         },
         {
           "id": "D01-F03",
-          "seccion_origen": "Meteoritos",
+          "seccion": "Meteoritos",
           "texto": "El Centro Espacial Johnson conserva meteoritos recuperados en distintos lugares de la Tierra. Los investigadores los examinan para estudiar los asteroides y la historia temprana del sistema solar."
         }
       ]
@@ -43,22 +43,22 @@
       "id": "D02",
       "tema": "Asteroides y sus clases",
       "titulo": "Datos sobre los asteroides",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/datos-sobre-los-asteroides/",
       "fragmentos": [
         {
           "id": "D02-F01",
-          "seccion_origen": "Introducción",
+          "seccion": "Introducción",
           "texto": "El cinturón principal concentra gran parte de los asteroides. Se encuentra entre las órbitas de Marte y Júpiter. En conjunto, la masa de todos los asteroides es menor que la de la Luna terrestre."
         },
         {
           "id": "D02-F02",
-          "seccion_origen": "Composición",
+          "seccion": "Composición",
           "texto": "La clasificación por composición distingue los tipos C, S y M. El tipo C es el más frecuente. Los asteroides S contienen silicatos y metal, mientras que los M son principalmente metálicos y contienen níquel y hierro."
         },
         {
           "id": "D02-F03",
-          "seccion_origen": "Clasificación de los asteroides",
+          "seccion": "Clasificación de los asteroides",
           "texto": "Los troyanos acompañan a un planeta en su órbita y se agrupan alrededor de los puntos de Lagrange L4 y L5. Júpiter posee la población más destacada de estos asteroides."
         }
       ]
@@ -67,22 +67,22 @@
       "id": "D03",
       "tema": "Estructura y exploración de los cometas",
       "titulo": "Datos sobre los cometas",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/datos-sobre-los-cometas/",
       "fragmentos": [
         {
           "id": "D03-F01",
-          "seccion_origen": "¿De dónde vienen los cometas?",
+          "seccion": "¿De dónde vienen los cometas?",
           "texto": "Más allá de Neptuno está el cinturón de Kuiper, donde orbitan cuerpos congelados. Las perturbaciones gravitatorias pueden desviar algunos de estos cuerpos hacia el Sol y dar lugar a cometas de período corto, cuya órbita tarda menos de 200 años."
         },
         {
           "id": "D03-F02",
-          "seccion_origen": "¿De dónde vienen los cometas?",
+          "seccion": "¿De dónde vienen los cometas?",
           "texto": "Cuando un cometa se acerca al Sol, desprende gas y polvo. Un cometa puede mostrar una cola de polvo y otra de iones. La luz y el viento solar empujan el material en dirección opuesta al Sol."
         },
         {
           "id": "D03-F03",
-          "seccion_origen": "La exploración de los cometas",
+          "seccion": "La exploración de los cometas",
           "texto": "Stardust sobrevoló el cometa Wild 2 en 2004, capturó partículas cometarias y transportó ese material a la Tierra en 2006. El análisis reveló minerales formados cerca del Sol o de otras estrellas."
         }
       ]
@@ -91,22 +91,22 @@
       "id": "D04",
       "tema": "Lluvias de meteoros",
       "titulo": "¿Qué es una lluvia de meteoritos?",
-      "autor_institucional": "NASA Space Place",
+      "institucion": "NASA Space Place",
       "url": "https://spaceplace.nasa.gov/meteor-shower/sp/",
       "fragmentos": [
         {
           "id": "D04-F01",
-          "seccion_origen": "¿Qué es una lluvia de meteoritos?",
+          "seccion": "¿Qué es una lluvia de meteoritos?",
           "texto": "Al aproximarse al Sol, un cometa libera partículas que quedan dispersas a lo largo de su trayectoria. Cuando la Tierra cruza ese rastro, muchas partículas entran en la atmósfera en un intervalo breve y se observa una lluvia de meteoros."
         },
         {
           "id": "D04-F02",
-          "seccion_origen": "¡Pero no hay nada de qué preocuparse!",
+          "seccion": "¡Pero no hay nada de qué preocuparse!",
           "texto": "Los meteoroides de una lluvia llegan desde direcciones muy parecidas. Por un efecto de perspectiva, sus estelas parecen salir de una misma región del cielo, como los rieles paralelos que parecen juntarse en el horizonte."
         },
         {
           "id": "D04-F03",
-          "seccion_origen": "¡Pero no hay nada de qué preocuparse! y «Planifica con anticipación»",
+          "seccion": "¡Pero no hay nada de qué preocuparse! y «Planifica con anticipación»",
           "texto": "Las Oriónidas parecen proceder de la región de Orión. El calendario de lluvias de la ficha sitúa a las Perseidas en agosto. Las fechas de mejor observación pueden variar de un año a otro."
         }
       ]
@@ -115,17 +115,17 @@
       "id": "D05",
       "tema": "Meteoritos procedentes de la Luna",
       "titulo": "Formación de la Luna",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/formacion-de-la-luna/",
       "fragmentos": [
         {
           "id": "D05-F01",
-          "seccion_origen": "Escrito en piedra",
+          "seccion": "Escrito en piedra",
           "texto": "Los impactos contra la Luna arrancan rocas de su superficie y pueden expulsarlas al espacio. Parte de esas rocas terminan cayendo en la Tierra como meteoritos lunares."
         },
         {
           "id": "D05-F02",
-          "seccion_origen": "Escrito en piedra",
+          "seccion": "Escrito en piedra",
           "texto": "Las muestras de las misiones Apolo proceden de un conjunto reducido de sitios de alunizaje. Los meteoritos lunares permiten examinar material de otras partes de la Luna y aportan evidencia complementaria sobre su formación."
         }
       ]
@@ -134,17 +134,17 @@
       "id": "D06",
       "tema": "Superficie del asteroide Bennu",
       "titulo": "El asteroide Bennu sorprende de nuevo: su superficie es como una piscina de pelotas de plástico",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/bennu-sorprende-de-nuevo-al-revelarse-que-su-superficie-es-como-una-piscina-de-pelotas/",
       "fragmentos": [
         {
           "id": "D06-F01",
-          "seccion_origen": "Inicio del artículo",
+          "seccion": "Inicio del artículo",
           "texto": "Las partículas del exterior de Bennu están poco unidas y dejan espacios entre ellas. Una superficie tan suelta ofrece poca resistencia al contacto, lo que explica por qué la nave recolectora podía hundirse en ella."
         },
         {
           "id": "D06-F02",
-          "seccion_origen": "Inicio del artículo",
+          "seccion": "Inicio del artículo",
           "texto": "OSIRIS-REx tomó una muestra en octubre de 2020. Justo después de recoger polvo y piedras, activó sus propulsores para retroceder y alejarse de la superficie."
         }
       ]
@@ -153,22 +153,22 @@
       "id": "D07",
       "tema": "Muestra de Bennu y misión OSIRIS-REx",
       "titulo": "Sorprendente hallazgo de fosfato en muestra de asteroide de OSIRIS-REx",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/sorprendente-hallazgo-de-fosfato-en-muestra-de-asteroide-de-osiris-rex/",
       "fragmentos": [
         {
           "id": "D07-F01",
-          "seccion_origen": "Inicio del artículo",
+          "seccion": "Inicio del artículo",
           "texto": "La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos."
         },
         {
           "id": "D07-F02",
-          "seccion_origen": "Inicio del artículo y apartado «Una sorpresa con fosfatos»",
+          "seccion": "Inicio del artículo y apartado «Una sorpresa con fosfatos»",
           "texto": "El polvo de la muestra de Bennu contiene abundante carbono, nitrógeno y compuestos orgánicos. En el laboratorio también se identificó fosfato de magnesio y sodio, un mineral que los datos de teledetección de la nave no habían revelado."
         },
         {
           "id": "D07-F03",
-          "seccion_origen": "Próximos pasos",
+          "seccion": "Próximos pasos",
           "texto": "OSIRIS-REx se lanzó el 8 de septiembre de 2016 y recogió material de la superficie de Bennu. La muestra llegó a la Tierra el 24 de septiembre de 2023."
         }
       ]
@@ -177,22 +177,22 @@
       "id": "D08",
       "tema": "Misión DART y el sistema Didymos-Dimorphos",
       "titulo": "La misión DART de la NASA cambió la órbita del asteroide Didymos alrededor del Sol",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/la-mision-dart-de-la-nasa-cambio-la-orbita-del-asteroide-didymos-alrededor-del-sol/",
       "fragmentos": [
         {
           "id": "D08-F01",
-          "seccion_origen": "Inicio del artículo",
+          "seccion": "Inicio del artículo",
           "texto": "Didymos y Dimorphos forman un sistema binario de asteroides unidos por la gravedad. El 26 de septiembre de 2022, la nave DART chocó intencionalmente contra Dimorphos, el miembro más pequeño del par."
         },
         {
           "id": "D08-F02",
-          "seccion_origen": "Alto impacto",
+          "seccion": "Alto impacto",
           "texto": "Los estudios citados por NASA estimaron que el tiempo que tardaba Dimorphos en orbitar a Didymos disminuyó en unos 33 minutos después del choque. Esta medición corresponde a la órbita de Dimorphos alrededor de Didymos."
         },
         {
           "id": "D08-F03",
-          "seccion_origen": "Cómo se logró",
+          "seccion": "Cómo se logró",
           "texto": "Para medir la trayectoria de Didymos, el equipo complementó otras observaciones con ocultaciones estelares. Estas se detectan cuando el asteroide pasa delante de una estrella lejana y bloquea momentáneamente su luz."
         }
       ]
@@ -201,17 +201,17 @@
       "id": "D09",
       "tema": "El cometa Halley y las eta acuáridas",
       "titulo": "Consejos de la NASA para observar el cielo en mayo de 2026",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/ciencias-terrestres/consejos-de-la-nasa-para-observar-el-cielo-en-mayo-de-2026/",
       "fragmentos": [
         {
           "id": "D09-F01",
-          "seccion_origen": "La lluvia de meteoros eta acuáridas ilumina la noche",
+          "seccion": "La lluvia de meteoros eta acuáridas ilumina la noche",
           "texto": "Las eta acuáridas se producen cuando la Tierra cruza polvo dejado por el cometa Halley y las partículas entran a la atmósfera. Las estelas parecen salir de la región de Acuario."
         },
         {
           "id": "D09-F02",
-          "seccion_origen": "La lluvia de meteoros eta acuáridas ilumina la noche",
+          "seccion": "La lluvia de meteoros eta acuáridas ilumina la noche",
           "texto": "Halley se acercó por última vez al sistema solar interior en 1986. NASA indica que su próximo regreso a esa región se espera para 2061."
         }
       ]
@@ -220,17 +220,17 @@
       "id": "D10",
       "tema": "Vesta y Ceres en la misión Dawn",
       "titulo": "Trabajo de detective cósmico: Por qué las rocas espaciales son importantes",
-      "autor_institucional": "NASA Ciencia",
+      "institucion": "NASA Ciencia",
       "url": "https://ciencia.nasa.gov/sistema-solar/por-que-las-rocas-espaciales-son-importantes/",
       "fragmentos": [
         {
           "id": "D10-F01",
-          "seccion_origen": "Los componentes básicos de los planetas",
+          "seccion": "Los componentes básicos de los planetas",
           "texto": "La sonda Dawn orbitó Vesta y Ceres y dio por terminada su misión en 2018. Ambos cuerpos tienen un interior diferenciado, con capas y material más denso concentrado en el núcleo."
         },
         {
           "id": "D10-F02",
-          "seccion_origen": "Los componentes básicos de los planetas",
+          "seccion": "Los componentes básicos de los planetas",
           "texto": "El artículo describe a Vesta como un cuerpo mayormente seco. Ceres presenta indicios de más agua, en buena parte en forma de hielo o asociada a minerales."
         }
       ]

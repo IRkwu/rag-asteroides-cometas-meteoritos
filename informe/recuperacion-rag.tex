@@ -1,0 +1,39 @@
+\section{Recuperación y verificación de fuentes}
+
+\subsection{Comparación en desarrollo}
+
+Con las 20 preguntas de desarrollo se comparó recuperar tres o cinco fragmentos del mismo índice. Las dos configuraciones usaron Gemma 3 4B con los mismos parámetros y la semilla 42. Para medir la recuperación se usaron las 16 preguntas respondibles. En cada una se consideró relevante el fragmento indicado en la referencia. \(\mathrm{Recall}@k\) mide la proporción de evidencia relevante recuperada y \(\mathrm{Precision}@k\), la proporción de fragmentos recuperados que coincide con esa evidencia. Los valores de la tabla son promedios por pregunta.
+
+\begin{table}[H]
+\centering\small
+\caption{Recuperación en las preguntas de desarrollo con evidencia.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Configuración & Evidencia recuperada & Recall@$k$ & Precision@$k$ \\
+\midrule
+$k=3$ & 16/16 & 1,000 & 0,333 \\
+$k=5$ & 16/16 & 1,000 & 0,200 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ambas configuraciones recuperaron el fragmento esperado en las 16 preguntas. Se eligió \(k=3\) antes de ejecutar la prueba reservada, porque logró el mismo recall con mayor precisión y envió dos fragmentos menos a Gemma. Con ambas configuraciones, el modelo citó el fragmento esperado en 14 de las 16 preguntas con evidencia y se abstuvo en las cuatro sin evidencia.
+
+\subsection{Prueba con las preguntas reservadas}
+
+Se hicieron 20 consultas con \(k=3\) y las mismas 20 sin documentos, manteniendo el modelo, la semilla y los parámetros. Con RAG se pidió responder y citar a partir del contexto recuperado. Sin documentos se pidió responder si conocía el dato. En ambos casos se indicó la misma frase de abstención. Se calculó el F1 por tokens en las 16 preguntas respondibles, excluyendo las citas y normalizando mayúsculas y separadores decimales.
+
+\begin{table}[H]
+\centering\small
+\caption{Comparación en la partición reservada.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Configuración & F1 medio & Abstenciones con evidencia & Abstenciones sin evidencia \\
+\midrule
+Sin documentos & 0,022 & 15/16 & 4/4 \\
+RAG con $k=3$ & 0,291 & 1/16 & 4/4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Con RAG se recuperó la evidencia en 16 de 16 preguntas y se citó el fragmento esperado en 15. La cita por sí sola no garantizó una respuesta útil. En \texttt{PRU-17}, Gemma citó \texttt{D04-F03}, pero omitió que las Perseidas ocurren en agosto. En \texttt{PRU-18}, se abstuvo pese a haber recuperado el fragmento que menciona los elementos del polvo de Bennu.

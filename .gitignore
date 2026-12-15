@@ -1,2 +1,5 @@
 __pycache__/
 *.csv.lock
+/datos/indice.json
+/tests/
+.ipynb_checkpoints/

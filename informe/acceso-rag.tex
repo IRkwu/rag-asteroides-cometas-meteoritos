@@ -1,0 +1,24 @@
+\section{API y acceso al sistema}
+
+FastAPI expone el RAG mediante dos endpoints. La consulta usa tres fragmentos, la configuración elegida en desarrollo.
+
+\begin{table}[H]
+\centering\small
+\caption{Endpoints del sistema RAG.}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Endpoint & Función \\
+\midrule
+\texttt{GET /estado} & Comprueba el índice y los modelos disponibles en Ollama. Informa cuántos fragmentos están indexados. \\
+\texttt{POST /consulta} & Recibe una pregunta en JSON. Devuelve la respuesta, los identificadores y el texto de los fragmentos recuperados. Las fuentes citadas incluyen el título, la sección y el enlace al original. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La API devuelve HTTP 422 si la pregunta está vacía o supera los 1000 caracteres. Devuelve HTTP 503 si falta el índice, está desactualizado o el servicio local no está disponible. Si Ollama rechaza la consulta o la respuesta carece de citas válidas, el estado es HTTP 502. Cuando el corpus no aporta el dato y Gemma se abstiene, la API devuelve HTTP 200 con el estado \texttt{abstencion}.
+
+\subsection{Interfaz de consulta y prueba}
+
+La página de inicio permite escribir la pregunta y abrir cada fragmento para leerlo junto con su procedencia. Los fragmentos citados aparecen abiertos y se distinguen de los que solo fueron recuperados. La ruta \texttt{/docs} documenta los endpoints y permite probarlos.
+
+En la prueba local, \texttt{/estado} informó 26 fragmentos. Al consultar por Bennu desde la página, la respuesta indicó 121,6 gramos y abrió el fragmento \texttt{D07-F01} con su enlace a NASA Ciencia. La API registró una abstención al consultar por el costo de DART y devolvió HTTP 422 ante una pregunta compuesta solo por espacios. Las pruebas automatizadas también cubrieron un índice ausente o desactualizado, un fallo de conexión a Ollama y una cita fuera del contexto recuperado.

@@ -1,0 +1,251 @@
+\documentclass[12pt]{report}
+\def\TITULO{Sistema RAG con Deep Learning}
+\def\subtitulo{Asteroides, cometas y meteoritos}
+\def\carrera{Ingeniería Civil en Informática}
+\def\asignatura{Deep Learning}
+\def\campus{}
+\input{Macros}
+\usepackage{tabularx}
+\setlength{\headheight}{15pt}
+\hypersetup{hidelinks,pdftitle={Sistema RAG con Deep Learning},pdfauthor={Álvaro Andler y Elías Soto}}
+\setcounter{tocdepth}{1}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\raggedbottom
+\renewcommand{\listtablename}{Índice de tablas}
+\title{
+  \vspace{2cm}\huge\textbf{\MakeUppercase{\TITULO}}\\[3mm]
+  \large\textit{\subtitulo}\\[1cm]
+  \Large Departamento de Ciencias de la Ingeniería\\
+  \Large\carrera\\[2mm]
+  \large\asignatura
+}
+\newcommand{\integrantes}{Álvaro Andler y Elías Soto}
+\author{\integrantes\\[3mm]Docente: Joel Torres Carrasco}
+\date{\vspace{2.2cm}14 de diciembre de 2026}
+
+\begin{document}
+\maketitle
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+
+\input{arquitectura-rag}
+
+\clearpage
+\section{Organización y trazabilidad documental}
+El asistente está dirigido a estudiantes y lectores de divulgación astronómica. Responde preguntas sobre asteroides, cometas y meteoritos y señala de qué fuente obtuvo cada dato. Con este corpus se compararon tres modelos para elegir el generador del RAG \cite{pauta}.
+
+\subsection{Corpus y fragmentación}
+El corpus \textit{Asteroides, cometas y meteoritos} reúne diez páginas de NASA Ciencia y NASA Space Place en español, consultadas el 8 de diciembre de 2026. Los originales HTML se consultan desde los enlaces del anexo. En \texttt{datos/corpus.json} se conservan el título, la institución, la URL, la sección de origen, la fecha de consulta y la versión del corpus.
+
+Se redactaron paráfrasis de hechos localizables y se omitieron la navegación, las imágenes y las cifras cambiantes \cite{nasauso}. El JSON UTF-8 contiene 26 fragmentos y 831 palabras. Cada fragmento tiene entre 20 y 40 palabras y reúne un hecho breve o una explicación corta. Se usaron fragmentos sin solapamiento para evitar que el mismo pasaje ocupara varias posiciones en los resultados.
+
+\subsection{Preguntas y particiones}
+Se usaron 20 preguntas de desarrollo para la comparación inicial. Ese mismo grupo servirá para comparar las configuraciones de recuperación. Las otras 20 preguntas se usarán en la evaluación final, una vez elegida la configuración. Cada grupo tiene 16 preguntas con evidencia y 4 sin evidencia. Las referencias indican la respuesta esperada y, cuando corresponde, el fragmento que la respalda.
+
+\subsection{Índice y actualización}
+El índice local \texttt{datos/indice.json} asocia cada ID de fragmento a su texto, sus metadatos y un vector de 1024 componentes. Por ejemplo, \texttt{D07-F01} identifica el primer fragmento del documento \texttt{D07} y permite volver a la sección citada. La indexación rechaza IDs repetidos y textos duplicados tras normalizar espacios y mayúsculas.
+
+El índice guarda la huella SHA-256 del corpus y el identificador del modelo de embeddings. Si alguno cambia, se vuelve a ejecutar \texttt{python app/rag.py indexar}. En una copia temporal se modificó el texto de Bennu y se comprobó que la consulta rechazó el índice desactualizado. Tras reconstruirlo, volvió a recuperar \texttt{D07-F01} con el texto actualizado y la misma fuente.
+
+\clearpage
+\input{recuperacion-rag}
+
+\clearpage
+\input{acceso-rag}
+
+\clearpage
+\input{calidad-rag}
+
+\clearpage
+\section{Selección y configuración de los LLM}
+\subsection{Modelos comparados}
+Se compararon tres familias de modelos de desarrolladores distintos, con variantes nominales de 3B y 4B.
+
+\begin{table}[H]
+\centering\small
+\caption{Modelos instalados que se usaron en la experimentación.}
+\label{tab:modelos}
+\begin{tabularx}{\linewidth}{@{}llXl@{}}
+\toprule
+Modelo & Familia & Desarrollador & Parámetros\\
+\midrule
+\texttt{llama3.2:3b} & Llama & Meta & 3,2 B\\
+\texttt{gemma3:4b} & Gemma & Google & 3,9 B\\
+\texttt{qwen3.5:4b} & Qwen & Alibaba Cloud (Qwen) & 4,2 B\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Los tres modelos usaron cuantización \texttt{Q4\_K\_M}. Sus etiquetas y digests se muestran en la sección 2 del notebook. Los tamaños en disco fueron 2,0 GB para Llama, 3,4 GB para Gemma y 3,3 GB para Qwen. Las licencias son Llama 3.2 Community License, Gemma Terms of Use y Apache 2.0, respectivamente \cite{metalic,gemmalic,qwenlic}.
+
+\subsection{Configuración y entorno}
+Se ejecutó Ollama 0.40.19 en Windows 11 Pro, con un AMD Ryzen 7 5700, 23,8 GiB de RAM y una NVIDIA GeForce RTX 3050 con 8 GiB de VRAM.
+
+\begin{table}[H]
+\centering\small
+\caption{Parámetros de la corrida formal.}
+\label{tab:config}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Parámetro & Valor\\
+\midrule
+Temperatura, \texttt{top\_p}, \texttt{top\_k} & 0,2, 0,9 y 40, respectivamente\\
+\texttt{num\_ctx}, \texttt{num\_predict} & 4096 y 256 tokens, respectivamente\\
+Semilla & 42 en la primera repetición y 43 en la segunda\\
+Modo de razonamiento & Desactivado en Qwen mediante \texttt{think=false}. No aplica en Llama y Gemma en la configuración probada.\\
+Salida y permanencia & \texttt{stream=false}, modelo en memoria hasta cinco minutos entre consultas\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Se desactivó el razonamiento explícito de Qwen para comparar respuestas directas y breves. Se conservaron las plantillas de conversación propias de cada modelo y se usaron las mismas instrucciones visibles.
+
+\clearpage
+\section{Experimento comparativo}
+\subsection{Protocolo}
+Cada pregunta de desarrollo tiene tres documentos de contexto asignados y ordenados en \texttt{datos/preguntas-desarrollo.csv}. El notebook inserta todos sus fragmentos, identificados entre corchetes, y agrega la pregunta. Tanto un caso respondible como uno sin evidencia se presentan con el mismo procedimiento. Las referencias se usan después de generar las respuestas.
+
+La instrucción compartida pide responder en español, de forma breve y exclusivamente con los fragmentos proporcionados. Cuando existe evidencia, el modelo debe citar un identificador entre corchetes. Cuando falta evidencia, debe responder «Sin evidencia suficiente.». Se usaron contextos fijos para que las diferencias en recuperación documental no intervinieran en la comparación de generadores.
+
+La comparación se ejecutó en una sola corrida de 120 consultas. Cada modelo recibió las 20 preguntas en dos repeticiones, para un total de 40 consultas por modelo. Todas finalizaron con motivo \texttt{stop}, sin errores de ejecución ni cortes por longitud.
+
+\subsection{Registro y reproducción}
+La comparación está en la sección 3 de \texttt{Proyecto.ipynb}. Con Ollama abierto y \texttt{REEJECUTAR = True} en la primera celda de código, el notebook vuelve a ejecutar las 120 consultas. Con el valor por defecto lee el registro guardado.
+
+Cada fila de \texttt{resultados-comparacion.csv} guarda modelo, repetición, pregunta, respuesta, evaluación, F1, tiempo de carga, tiempo de inferencia, tokens generados y VRAM. El contexto se reconstruye desde las preguntas y la configuración es común a todas las consultas, por lo que no se repite en cada fila. Una falla de Ollama o un corte por longitud se registra como \texttt{ERROR} en la respuesta.
+
+La API distingue tiempo de carga, procesamiento del prompt y generación \cite{ollamagen}. En este análisis, \emph{inferencia} es la suma de los dos últimos. La memoria del modelo y la VRAM se consultaron inmediatamente después de generar \cite{ollamaps}.
+
+\clearpage
+\section{Análisis de resultados}
+\subsection{Criterios de corrección}
+Cada respuesta se cotejó con su referencia y el contexto. Se aceptaron formulaciones equivalentes que entregan el dato solicitado. El respaldo documental exige una cita a un fragmento que sostenga la respuesta. Una respuesta correcta sin cita conserva su crédito en corrección, con respaldo insuficiente en la salida. El registro permite verificar la evidencia disponible. La procedencia interna del dato en el modelo queda indeterminada.
+
+Las abstenciones esperadas se evaluaron por su sentido. Se registró por separado el cumplimiento literal de «Sin evidencia suficiente.». Se calculó además el F1 por tokens de las respuestas de las consultas respondibles. Se normalizaron mayúsculas y separadores decimales, se excluyeron citas y signos, y las abstenciones se trataron como predicciones vacías.
+
+\begin{table}[H]
+\centering\small
+\caption{Calidad y conducta por modelo en las consultas de desarrollo.}
+\label{tab:calidad}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Modelo & Correctas & Con respaldo & Abstenciones correctas & F1 por tokens\\
+\midrule
+Llama 3.2 3B & 16/32 & 3/32 & 8/8 & 0,154\\
+Gemma 3 4B & 32/32 & 32/32 & 8/8 & 0,379\\
+Qwen 3.5 4B & 32/32 & 30/32 & 8/8 & 0,412\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{calidad.png}
+\caption{Corrección, respaldo documental y abstención. Los rótulos indican el número de consultas que cumplen el criterio y su denominador.}
+\label{fig:calidad}
+\end{figure}
+
+Gemma y Qwen acertaron las mismas 32 consultas respondibles. Qwen tuvo mayor coincidencia léxica con las referencias y omitió dos citas. Llama se abstuvo en 16 consultas con evidencia. Entre las ocho consultas sin evidencia por modelo, Gemma y Qwen usaron siempre la frase literal solicitada y Llama lo hizo en dos.
+
+\subsection{Tiempo y recursos}
+\begin{table}[H]
+\centering\small
+\caption{Tiempos y VRAM por modelo, medidos en la corrida formal.}
+\label{tab:tiempos}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Modelo & Inferencia & Carga & Primera carga & VRAM\\
+ & mediana (ms) & mediana (ms) & (ms) & (GiB)\\
+\midrule
+Llama 3.2 3B & 256,3 & 2,86 & 6344,8 & 2,39\\
+Gemma 3 4B & 633,9 & 2,65 & 2,9 & 2,68\\
+Qwen 3.5 4B & 703,0 & 2,83 & 2629,7 & 2,92\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{recursos.png}
+\caption{Mediana del tiempo de inferencia y VRAM del modelo cargado.}
+\label{fig:recursos}
+\end{figure}
+
+Llama registró la menor inferencia mediana y la menor VRAM. Gemma tuvo una mediana de inferencia y una VRAM inferiores a Qwen. El estado de carga al iniciar cada bloque fue distinto. La primera carga describe lo observado y no constituye una medición controlada de arranque en frío. La VRAM informada corresponde al modelo cargado y no representa el consumo máximo del sistema. La muestra se ejecutó en un solo equipo y las dos repeticiones comparten preguntas y contextos.
+
+\subsection{Casos representativos}
+\begin{description}[leftmargin=0pt,labelwidth=0pt,labelsep=0pt,style=nextline]
+\item[DES-08. Masa de la muestra de Bennu.] Los tres modelos indicaron 121,6 gramos. Gemma y Qwen citaron \texttt{D07-F01} y Llama omitió la cita.
+\item[DES-03. Tipos de cola de un cometa.] Gemma y Qwen identificaron la cola de polvo y la de iones con \texttt{D03-F02}. Llama se abstuvo en ambas repeticiones aun con evidencia.
+\item[DES-06. Origen de los meteoritos lunares.] Llama citó \texttt{D05-F01} y dio la causa correcta en la primera repetición. En la segunda se abstuvo. Gemma y Qwen mantuvieron la respuesta respaldada.
+\item[DES-19. Cambio de período tras el impacto de DART.] Llama acertó unos 33 minutos en ambas repeticiones. La segunda citó \texttt{D08-F01}, donde se describe el impacto. La magnitud se encuentra en \texttt{D08-F02}.
+\item[DES-14. Clase de asteroide más común.] Los tres identificaron el tipo C. Gemma citó \texttt{D02-F02} dos veces. Llama y Qwen omitieron la cita.
+\item[DES-10. Costo total de la misión DART.] El dato falta en el corpus. Los tres se abstuvieron. Gemma y Qwen usaron la frase pedida y Llama expresó el mismo sentido con una variante.
+\end{description}
+
+\section{Selección fundamentada}
+\subsection{Matriz de decisión ponderada}
+La pauta establece seis criterios y deja abiertos los pesos \cite{pauta}. En el escenario base se asignó un sexto del total a cada criterio. Calidad, respaldo documental y abstención se expresan sobre 100 según sus proporciones observadas. Para latencia y VRAM se divide el menor valor observado por el valor de cada modelo y se multiplica por 100. La licencia recibe 100 cuando los términos publicados contemplan el uso local previsto, sujeto a sus condiciones.
+
+\begin{table}[H]
+\centering\small
+\caption{Puntajes normalizados de la matriz y total ponderado.}
+\label{tab:matriz}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Criterio & Peso & Llama 3.2 & Gemma 3 & Qwen 3.5\\
+\midrule
+Calidad & \(1/6\) & 50,00 & 100,00 & 100,00\\
+Respaldo documental & \(1/6\) & 9,38 & 100,00 & 93,75\\
+Abstención & \(1/6\) & 100,00 & 100,00 & 100,00\\
+Latencia & \(1/6\) & 100,00 & 40,44 & 36,46\\
+Recursos & \(1/6\) & 100,00 & 88,85 & 81,55\\
+Licencia & \(1/6\) & 100,00 & 100,00 & 100,00\\
+\midrule
+Total ponderado & 100\,\% & 76,56 & \textbf{88,21} & 85,29\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El total se calcula con los valores sin redondear. Si el criterio de calidad se mide con el F1 léxico, Gemma conserva el primer lugar. Si se aumenta el peso de la latencia y se reparte por igual el resto, Llama iguala a Gemma alrededor del 30,3\,\% de peso para la latencia.
+
+\subsection{Modelo elegido y compromisos}
+Se seleccionó \textbf{Gemma 3 4B} (\texttt{gemma3:4b}) como generador del RAG. Resolvió y respaldó las 32 consultas con evidencia, se abstuvo en las ocho consultas sin evidencia y registró menos latencia mediana y VRAM que Qwen. Frente a Llama, la selección implica mayor latencia y VRAM a cambio de más respuestas correctas y con respaldo documental.
+
+Las tres opciones tienen términos publicados que contemplan el uso local. Las condiciones de uso y redistribución son distintas \cite{metalic,gemmalic,qwenlic}. La matriz puntúa la compatibilidad con el uso local evaluado. Gemma se rige por los términos de Google y su política de usos prohibidos. La evaluación del RAG integrado utilizará recuperación real y la partición reservada.
+
+\begingroup\let\chapter\section
+\renewcommand{\bibname}{Referencias}
+\begin{thebibliography}{9}
+\addcontentsline{toc}{section}{Referencias}
+\bibitem{pauta} Joel Torres Carrasco. \textit{Proyecto RA II. Experimentación con LLMs y Desarrollo de un Sistema RAG}. Deep Learning, Universidad de Los Lagos, 2026. Páginas 2 a 5 de \texttt{Electivo\_\_DL-4.pdf}.
+\bibitem{nasauso} NASA. \href{https://www.nasa.gov/nasa-brand-center/images-and-media/}{\textit{NASA Images and Media Usage Guidelines}}.
+\bibitem{ollamagen} Ollama. \href{https://docs.ollama.com/api/generate}{\textit{Generate a response}. Documentación de la API}.
+\bibitem{ollamaps} Ollama. \href{https://docs.ollama.com/api/ps}{\textit{List running models}. Documentación de la API}.
+\bibitem{metalic} Meta. \href{https://dev.meta.ai/llama/llama3_2/license}{\textit{Llama 3.2 Community License Agreement}}.
+\bibitem{gemmalic} Google. \href{https://gemma.ai/resources/terms/}{\textit{Gemma Terms of Use}}. Secciones 2.2 y 3, y apéndice aplicable a Gemma 3.
+\bibitem{qwenlic} Qwen. \href{https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE}{\textit{Licencia Apache 2.0 de Qwen3.5-4B}}.
+\end{thebibliography}
+\endgroup
+
+\clearpage
+\section*{Anexo. Trazabilidad y evidencias}
+\addcontentsline{toc}{section}{Anexo. Trazabilidad y evidencias}
+\subsection*{Fuentes del corpus}
+Las diez páginas se consultaron el 8 de diciembre de 2026. El enlace de cada fila abre la página de origen. El corpus local conserva además la sección exacta de cada fragmento.
+\input{fuentes-corpus}
+
+\subsection*{Archivos de respaldo}
+\begin{description}[leftmargin=0pt,labelwidth=0pt,labelsep=0pt,style=nextline]
+\item[Repositorio del proyecto.] \url{https://github.com/IRkwu/rag-asteroides-cometas-meteoritos}
+\item[Notebook.] \texttt{Proyecto.ipynb} reúne el desarrollo, la comparación de modelos, la evaluación del RAG y las pruebas de calidad con sus salidas.
+\item[Código.] \texttt{app/} contiene \texttt{rag.py}, \texttt{main.py} y la interfaz web.
+\item[Datos.] \texttt{datos/} contiene el corpus y, en archivos separados, las preguntas y referencias de desarrollo y de la prueba reservada. El índice se guarda en \texttt{datos/indice.json}.
+\item[Resultados.] \texttt{resultados/} contiene \texttt{resultados-comparacion.csv} con las 120 respuestas evaluadas, \texttt{matriz-decision-rag.csv}, \texttt{recuperacion-desarrollo.csv}, \texttt{evaluacion-reservada.csv} y \texttt{verificacion-calidad.json}. Las métricas se calculan en el notebook a partir de estos archivos.
+\end{description}
+
+\end{document}

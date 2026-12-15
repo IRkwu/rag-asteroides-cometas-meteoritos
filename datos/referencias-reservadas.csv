@@ -1,0 +1,21 @@
+﻿id,respondible,respuesta,fragmento,justificacion
+PRU-01,sí,La estela luminosa producida durante la entrada de un meteoroide en la atmósfera.,D01-F01,
+PRU-02,sí,L4 y L5.,D02-F03,
+PRU-03,sí,El cinturón de Kuiper.,D03-F01,
+PRU-04,sí,Orión.,D04-F03,
+PRU-05,no,,,"El corpus menciona el regreso de Halley al sistema solar interior y su relación con las eta acuáridas, pero no da el período de rotación de su núcleo."
+PRU-06,sí,Permiten estudiar material de otros lugares de la Luna además de los pocos sitios de alunizaje de Apolo.,D05-F02,
+PRU-07,sí,Activó sus propulsores para retroceder.,D06-F02,
+PRU-08,sí,El 24 de septiembre de 2023.,D07-F03,
+PRU-09,sí,La observación de ocultaciones estelares.,D08-F03,
+PRU-10,no,,,"El corpus describe los cuerpos que orbitó Dawn y su estructura, pero no documenta la potencia eléctrica de la nave."
+PRU-11,sí,En 2061.,D09-F02,
+PRU-12,sí,Que está organizado en capas y que el material más denso se concentra en el núcleo.,D10-F01,
+PRU-13,sí,Meteoroide.,D01-F01,
+PRU-14,sí,Níquel y hierro.,D02-F02,
+PRU-15,no,,,"Los fragmentos confirman la presencia del mineral, pero no especifican qué porcentaje de la muestra representaba."
+PRU-16,sí,En dirección opuesta al Sol.,D03-F02,
+PRU-17,sí,En agosto.,D04-F03,
+PRU-18,sí,Carbono y nitrógeno.,D07-F02,
+PRU-19,sí,Ceres.,D10-F02,
+PRU-20,no,,,"El corpus contiene la fecha del sobrevuelo y el tipo de material recogido, pero no una temperatura del núcleo."

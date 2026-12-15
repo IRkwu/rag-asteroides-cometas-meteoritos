@@ -1,22 +1,8 @@
-﻿modelo,criterio,peso_exacto,valor_medido,unidad,puntaje_0_100,aporte_ponderado,regla_o_evidencia,fuente_licencia
-llama3.2:3b,Calidad,1/6,16/32,fracción,50.000000,8.333333,Respuestas semánticamente correctas entre consultas respondibles,
-llama3.2:3b,Respaldo documental,1/6,3/32,fracción,9.375000,1.562500,Respuestas correctas con evidencia citada entre consultas respondibles,
-llama3.2:3b,Abstención,1/6,8/8,fracción,100.000000,16.666667,Abstenciones apropiadas entre consultas sin evidencia,
-llama3.2:3b,Latencia,1/6,256.338000,ms,100.000000,16.666667,Mediana de inferencia por modelo. Puntaje: 100 × mejor valor / valor observado.,
-llama3.2:3b,Recursos,1/6,2.385117,GiB,100.000000,16.666667,Mediana de VRAM del modelo cargado. Puntaje: 100 × mejor valor / valor observado.,
-llama3.2:3b,Licencia,1/6,Compatible con uso local de divulgación sujeto a sus términos,,100.000000,16.666667,"Llama 3.2 Community License. Meta, secciones 1(a) y 1(b). Concede uso bajo sus términos y su política de uso aceptable.",https://dev.meta.ai/llama/llama3_2/license
-llama3.2:3b,Puntaje total,1,,puntos,76.562500,76.562500,Suma de los aportes ponderados sin redondear,
-gemma3:4b,Calidad,1/6,32/32,fracción,100.000000,16.666667,Respuestas semánticamente correctas entre consultas respondibles,
-gemma3:4b,Respaldo documental,1/6,32/32,fracción,100.000000,16.666667,Respuestas correctas con evidencia citada entre consultas respondibles,
-gemma3:4b,Abstención,1/6,8/8,fracción,100.000000,16.666667,Abstenciones apropiadas entre consultas sin evidencia,
-gemma3:4b,Latencia,1/6,633.869000,ms,40.440217,6.740036,Mediana de inferencia por modelo. Puntaje: 100 × mejor valor / valor observado.,
-gemma3:4b,Recursos,1/6,2.684521,GiB,88.847014,14.807836,Mediana de VRAM del modelo cargado. Puntaje: 100 × mejor valor / valor observado.,
-gemma3:4b,Licencia,1/6,Compatible con uso local de divulgación sujeto a sus términos,,100.000000,16.666667,"Gemma Terms of Use. Google, secciones 2.2 y 3, y apéndice aplicable a Gemma 3. Permite uso sujeto a sus condiciones y política de usos prohibidos.",https://gemma.ai/resources/terms/
-gemma3:4b,Puntaje total,1,,puntos,88.214539,88.214539,Suma de los aportes ponderados sin redondear,
-qwen3.5:4b,Calidad,1/6,32/32,fracción,100.000000,16.666667,Respuestas semánticamente correctas entre consultas respondibles,
-qwen3.5:4b,Respaldo documental,1/6,30/32,fracción,93.750000,15.625000,Respuestas correctas con evidencia citada entre consultas respondibles,
-qwen3.5:4b,Abstención,1/6,8/8,fracción,100.000000,16.666667,Abstenciones apropiadas entre consultas sin evidencia,
-qwen3.5:4b,Latencia,1/6,703.008000,ms,36.463027,6.077171,Mediana de inferencia por modelo. Puntaje: 100 × mejor valor / valor observado.,
-qwen3.5:4b,Recursos,1/6,2.924814,GiB,81.547641,13.591273,Mediana de VRAM del modelo cargado. Puntaje: 100 × mejor valor / valor observado.,
-qwen3.5:4b,Licencia,1/6,Compatible con uso local de divulgación sujeto a sus términos,,100.000000,16.666667,"Apache 2.0. Qwen, licencia Apache 2.0, secciones 2 a 4. Establece permisos y condiciones de licencia, incluidos avisos para redistribución.",https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE
-qwen3.5:4b,Puntaje total,1,,puntos,85.293445,85.293445,Suma de los aportes ponderados sin redondear,
+﻿criterio,peso,llama3.2:3b,gemma3:4b,qwen3.5:4b
+Calidad,1/6,50.0,100.0,100.0
+Respaldo documental,1/6,9.38,100.0,93.75
+Abstención,1/6,100.0,100.0,100.0
+Latencia,1/6,100.0,40.44,36.46
+Recursos,1/6,100.0,88.85,81.55
+Licencia,1/6,100.0,100.0,100.0
+Puntaje total,1,76.56,88.21,85.29

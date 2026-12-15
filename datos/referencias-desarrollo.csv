@@ -1,0 +1,21 @@
+﻿id,respondible,respuesta,fragmento,justificacion
+DES-01,sí,Meteorito.,D01-F02,
+DES-02,sí,Entre Marte y Júpiter.,D02-F01,
+DES-03,sí,Una cola de polvo y una cola de iones.,D03-F02,
+DES-04,sí,El rastro de partículas que el cometa dejó a lo largo de su órbita.,D04-F01,
+DES-05,no,,,"El corpus indica qué recogió Stardust y cuándo sobrevoló Wild 2, pero no da la masa del cometa."
+DES-06,sí,Los impactos contra la superficie de la Luna.,D05-F01,
+DES-07,sí,"Sus partículas estaban poco unidas y había espacios entre ellas, de modo que la superficie ofrecía poca resistencia.",D06-F01,
+DES-08,sí,"121,6 gramos.",D07-F01,
+DES-09,sí,Contra Dimorphos.,D08-F01,
+DES-10,no,,,"Los fragmentos describen el impacto, el cambio orbital y la medición, pero no indican el costo de la misión."
+DES-11,sí,Del cometa Halley.,D09-F01,
+DES-12,sí,Dawn.,D10-F01,
+DES-13,sí,El Centro Espacial Johnson.,D01-F03,
+DES-14,sí,El tipo C.,D02-F02,
+DES-15,no,,,"El corpus describe la poca resistencia de la superficie y la maniobra de recolección, pero no informa la temperatura local en el momento del contacto."
+DES-16,sí,Del cometa Wild 2.,D03-F03,
+DES-17,sí,Por la perspectiva. Los meteoroides llegan desde direcciones muy parecidas y sus trayectorias aparentan converger.,D04-F02,
+DES-18,sí,Fosfato de magnesio y sodio.,D07-F02,
+DES-19,sí,En unos 33 minutos.,D08-F02,
+DES-20,no,,,"El corpus describe el origen aparente de las Oriónidas, pero carece de conteos locales de observación en Puerto Montt."

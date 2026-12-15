@@ -1,0 +1,32 @@
+\section{Arquitectura e implementación RAG}
+
+En la comparación inicial, cada pregunta venía con documentos asignados. Ahora el sistema busca los fragmentos a partir de la pregunta. Qwen3 Embedding 0.6B genera los vectores para la búsqueda y Gemma 3 4B responde con los fragmentos recuperados como contexto.
+
+\begin{figure}[H]
+\centering\small
+\newcommand{\pasorag}[2]{\fbox{\parbox[c][1.05cm][c]{.36\linewidth}{\centering\textbf{#1}\\{\footnotesize #2}}}}
+\begin{tabular}{@{}ccc@{}}
+\textbf{Preparación del índice} && \textbf{Consulta} \\[3pt]
+\pasorag{Corpus JSON}{Diez páginas de NASA} && \pasorag{Pregunta}{Texto ingresado por el usuario} \\
+\(\downarrow\) && \(\downarrow\) \\
+\pasorag{Lectura y limpieza}{26 fragmentos con ID y fuente} && \pasorag{Embedding de la pregunta}{Qwen3 Embedding 0.6B} \\
+\(\downarrow\) && \(\downarrow\) \\
+\pasorag{Índice JSON}{Vectores de Qwen y metadatos} & \(\longrightarrow\) & \pasorag{Recuperación}{Orden por similitud coseno} \\
+&& \(\downarrow\) \\
+&& \pasorag{Generación}{Gemma recibe los primeros fragmentos} \\
+&& \(\downarrow\) \\
+&& \pasorag{Respuesta}{Citas verificadas y enlaces a las fuentes}
+\end{tabular}
+\caption{Preparación del índice y recorrido de una consulta.}
+\label{fig:arquitectura-rag}
+\end{figure}
+
+El índice conserva los 26 fragmentos temáticos y sus identificadores, que son los mismos de las referencias. Al leer el JSON se normalizan los espacios y se revisan duplicados. Cada vector se guarda junto al texto, el título, la sección y el enlace de origen. Si cambia el corpus o el modelo de embeddings, el sistema pide reconstruir el índice.
+
+El sistema convierte la pregunta en un vector y ordena los fragmentos por similitud coseno. Gemma recibe los tres primeros. El sistema comprueba que las citas correspondan a fragmentos entregados al modelo.
+
+\subsection{Consulta de demostración}
+
+Al preguntar por la masa de la muestra de Bennu, el sistema recuperó \texttt{D07-F01}, \texttt{D07-F02} y \texttt{D07-F03}, en ese orden. Gemma respondió «\texttt{[D07-F01]} La muestra de rocas y polvo del asteroide Bennu recuperada por la misión OSIRIS-REx tenía una masa de 121,6 gramos.» La cita lleva al inicio del \href{https://ciencia.nasa.gov/sistema-solar/sorprendente-hallazgo-de-fosfato-en-muestra-de-asteroide-de-osiris-rex/}{artículo de NASA Ciencia}.
+
+Para la pregunta sobre el costo total de DART, el sistema encontró tres fragmentos de la misión. Ninguno daba el costo y Gemma respondió «Sin evidencia suficiente.».

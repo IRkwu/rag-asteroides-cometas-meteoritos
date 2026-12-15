@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asteroides, cometas y meteoritos</title>
+  <link rel="stylesheet" href="/web/estilos.css">
+  <script src="/web/consulta.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="ancho">
+      <div class="barra">
+        <p id="estado" role="status">Comprobando el estado del servicio…</p>
+        <a href="/docs">Documentación de la API</a>
+      </div>
+      <h1>Asteroides, cometas<br> y meteoritos</h1>
+      <p class="descripcion">Consulta el corpus de NASA y revisa los fragmentos detrás de cada respuesta.</p>
+    </div>
+  </header>
+  <main class="ancho consulta">
+    <div class="columna">
+      <form id="formulario">
+        <label for="pregunta">Tu pregunta</label>
+        <textarea id="pregunta" name="pregunta" rows="3" maxlength="1000" required
+                  aria-describedby="error" placeholder="¿Cuántos gramos pesaba la muestra de Bennu?"></textarea>
+        <div class="acciones">
+          <button id="enviar" type="submit">Consultar</button>
+          <p id="progreso" role="status"></p>
+        </div>
+        <p id="error" class="error" role="alert"></p>
+      </form>
+      <section id="resultado" aria-labelledby="titulo-respuesta" hidden>
+        <h2 id="titulo-respuesta" tabindex="-1">Respuesta</h2>
+        <p id="respuesta"></p>
+      </section>
+    </div>
+    <aside class="evidencia" aria-labelledby="titulo-fuentes">
+      <h2 id="titulo-fuentes">Fuentes consultadas</h2>
+      <p id="sin-fuentes">Los fragmentos encontrados se mostrarán aquí al consultar.</p>
+      <ol id="fragmentos" hidden></ol>
+    </aside>
+  </main>
+</body>
+</html>

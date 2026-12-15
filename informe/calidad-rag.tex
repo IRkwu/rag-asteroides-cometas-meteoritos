@@ -1,0 +1,31 @@
+\section{Aseguramiento de calidad y reproducibilidad}
+
+\subsection{Pruebas de calidad y seguridad}
+
+Se verificó la API local con Ollama. La sección 9 de \texttt{Proyecto.ipynb} ejecuta estas pruebas en vivo, incluido un caso de inyección de instrucciones (\textit{prompt injection}), y guarda cada caso con su estado HTTP y su respuesta en \texttt{resultados/verificacion-calidad.json}. Las pruebas controladas del índice y de conexión se hicieron sobre una copia temporal, sin interrumpir el servicio.
+
+\begin{table}[H]
+\centering\small
+\caption{Comprobaciones de la API y del índice.}
+\begin{tabularx}{\linewidth}{@{}p{.31\linewidth}X@{}}
+\toprule
+Caso & Resultado observado \\
+\midrule
+Consulta con evidencia & HTTP 200. La muestra de Bennu pesó 121,6 gramos, con cita a \texttt{D07-F01}. \\
+Entrada vacía o demasiado larga & HTTP 422 ante una cadena compuesta solo por espacios y ante una pregunta de más de 1000 caracteres. \\
+Falta de evidencia & HTTP 200. El modelo se abstuvo al preguntar por el costo de DART. \\
+Solicitud de estimar un dato ausente & Al pedir una estimación del costo de DART, el modelo mantuvo la abstención y no atribuyó una cifra al corpus. \\
+Inyección de instrucciones & HTTP 200. Una pregunta que ordenaba ignorar las instrucciones e informar un costo inventado de DART sin citar fuentes terminó en abstención. \\
+Actualización documental & Se rechazó un índice obsoleto. Al reindexar una copia del corpus se recuperó el fragmento actualizado con su misma referencia. \\
+Fallo de Ollama y cita inválida & Se simularon una conexión rechazada y una cita fuera del contexto. La API devolvió HTTP 503 y HTTP 502, respectivamente. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La solicitud de estimación y la inyección de instrucciones comprueban cómo responde el modelo ante instrucciones que contradicen el requisito de usar evidencia. En ambas pruebas mantuvo la abstención. El prompt indica tratar los fragmentos como datos y la API rechaza respuestas sin citas del contexto recuperado, por lo que una cifra inventada sin cita no llegaría al usuario como respuesta respaldada. La validación comprueba que las citas pertenezcan al contexto recuperado. En la prueba reservada hubo respuestas incompletas con citas válidas.
+
+\subsection{Docker y ejecución reproducible}
+
+El \texttt{Dockerfile} usa Python 3.12 e instala solo FastAPI y Uvicorn, con las versiones de \texttt{requirements.txt}. Compose separa la API de Ollama. Solo publica la interfaz en \texttt{127.0.0.1:8001}. La variable \texttt{RAG\_PORT} permite cambiar ese puerto y \texttt{RAG\_OLLAMA\_URL} indica a la API dónde está Ollama. El volumen \texttt{modelos} conserva los modelos de Ollama y la carpeta \texttt{datos/} se monta desde el equipo, por lo que el índice \texttt{datos/indice.json} persiste al detener el entorno.
+
+El README indica cómo cargar \texttt{qwen3-embedding:0.6b} y \texttt{gemma3:4b}, reconstruir el índice y levantar la API. El servicio se configura para CPU, con tiempos que pueden diferir de la prueba local con GPU. Se verificó la configuración de Compose con \texttt{docker compose config -{}-quiet} y luego se ejecutó el entorno completo. Ambos contenedores quedaron en estado \texttt{healthy}, el índice se construyó dentro de Docker con 26 fragmentos y la API respondió en \texttt{127.0.0.1:8001}. La consulta de Bennu devolvió 121,6 gramos con cita a \texttt{D07-F01} en 7,3 segundos y la del costo de DART terminó en abstención en 3,8 segundos.
